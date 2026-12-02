@@ -3,5 +3,6 @@ public class App {
         System.out.println("World Hello!");
         System.out.println("BSIT302");
         //hello
+        System.out.println("BSIT301");
     }
 }
